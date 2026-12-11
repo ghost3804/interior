@@ -49,26 +49,26 @@
   "name": "실내디자인 실무도서 작성",
   "course": "실내건축기사",
   "hours": 60,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "0802010719_17v3.json",
+  "count": 60,
+  "status": "검수 전 초안"
  },
  {
   "code": "0802010720_17v3",
   "name": "실내디자인 설계도서 작성",
   "course": "실내건축기사",
   "hours": 60,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "0802010720_17v3.json",
+  "count": 60,
+  "status": "검수 전 초안"
  },
  {
   "code": "1403010407_14v2",
   "name": "실내건축설계 프레젠테이션",
   "course": "실내건축기사",
   "hours": 45,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "1403010407_14v2.json",
+  "count": 60,
+  "status": "검수 전 초안"
  }
 ]
