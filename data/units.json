@@ -4,18 +4,18 @@
   "name": "실내디자인 자료 조사 분석",
   "course": "실내건축기사",
   "hours": 60,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "0802010702_17v2.json",
+  "count": 60,
+  "status": "검수 전 초안"
  },
  {
   "code": "0802010704_17v3",
   "name": "실내디자인 기획",
   "course": "실내건축기사",
   "hours": 90,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "0802010704_17v3.json",
+  "count": 60,
+  "status": "검수 전 초안"
  },
  {
   "code": "0802010708_17v2",
