@@ -31,18 +31,18 @@
   "name": "실내디자인 기본 계획",
   "course": "실내건축기사",
   "hours": 45,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "0802010717_17v3.json",
+  "count": 60,
+  "status": "검수 전 초안"
  },
  {
   "code": "0802010718_17v3",
   "name": "실내디자인 세부 공간계획",
   "course": "실내건축기사",
   "hours": 60,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "0802010718_17v3.json",
+  "count": 61,
+  "status": "검수 전 초안"
  },
  {
   "code": "0802010719_17v3",
